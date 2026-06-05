@@ -1,0 +1,7 @@
+{
+  "name": "<%= kebabCase(projectName) %>",
+  "version": "0.1.0",
+  "scripts": {
+    "postgenerate": "node scripts/after-write.cjs"
+  }
+}

@@ -1,0 +1,19 @@
+version: 1
+name: template-case-hooks
+description: Hook execution template case.
+variables:
+  enabled: true
+  filePatterns:
+    mode: all
+    patterns:
+      - "**/*"
+  inquirerQuestions:
+    - name: projectName
+      type: input
+      message: Project name
+      default: hook-demo
+hooks:
+  after_write:
+    scriptType: shell
+    script: node scripts/after-write.cjs
+    errorHandling: stop
